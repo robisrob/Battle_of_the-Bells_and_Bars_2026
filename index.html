@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Battle of the Bells & Bars</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    background:#050505;
+    color:white;
+    font-family:'Inter',sans-serif;
+    overflow-x:hidden;
+}
+
+/* background dots */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background-image:radial-gradient(#ff3fc455 1px, transparent 1px);
+    background-size:18px 18px;
+    opacity:0.35;
+    z-index:-1;
+}
+
+.container{
+    padding:18px;
+    max-width:700px;
+    margin:auto;
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:28px;
+}
+
+.hero h1{
+    font-family:'Anton',sans-serif;
+    font-size:64px;
+    line-height:0.95;
+    margin:10px 0;
+    letter-spacing:2px;
+}
+
+.hero span{
+    color:#ff3fc4;
+}
+
+.card{
+    background:#0f0f0f;
+    border:3px solid #ff3fc4;
+    border-radius:28px;
+    padding:22px;
+    margin-bottom:24px;
+    box-shadow:
+        0 0 18px rgba(255,63,196,0.18),
+        inset 0 0 20px rgba(255,255,255,0.02);
+}
+
+.badge{
+    display:inline-block;
+    background:#ff3fc4;
+    color:black;
+    padding:8px 14px;
+    border-radius:10px;
+    font-weight:800;
+    font-size:14px;
+    margin-bottom:14px;
+}
+
+.title{
+    font-family:'Anton',sans-serif;
+    font-size:54px;
+    line-height:0.95;
+    margin-bottom:18px;
+    letter-spacing:1px;
+}
+
+.cap{
+    display:inline-block;
+    border:2px solid #ff3fc4;
+    color:#ff3fc4;
+    padding:8px 16px;
+    border-radius:12px;
+    font-weight:800;
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+li{
+    position:relative;
+    padding-left:26px;
+    margin-bottom:16px;
+    font-size:24px;
+    line-height:1.35;
+    font-weight:600;
+}
+
+li::before{
+    content:"•";
+    color:#ff3fc4;
+    position:absolute;
+    left:0;
+    top:0;
+    font-size:30px;
+    line-height:1;
+}
+
+.highlight{
+    color:#ff3fc4;
+    font-weight:800;
+}
+
+.description{
+    margin-top:18px;
+    color:#e5e5e5;
+    font-size:20px;
+    line-height:1.6;
+}
+
+.icon{
+    font-size:42px;
+    float:right;
+    margin-top:-10px;
+}
+
+.footer{
+    text-align:center;
+    opacity:0.6;
+    font-size:14px;
+    padding:12px 0 30px;
+}
+
+@media(max-width:600px){
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    .title{
+        font-size:42px;
+    }
+
+    li{
+        font-size:20px;
+    }
+
+    .description{
+        font-size:18px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="hero">
+        <h1>
+            BATTLE<br>
+            <span>OF THE</span><br>
+            BELLS & BARS
+        </h1>
+    </div>
+
+    <!-- WORKOUT 1 -->
+
+    <div class="card">
+
+        <div class="badge">WORKOUT 1</div>
+
+        <div class="icon">🏃</div>
+
+        <div class="title">IRON ENDURANCE</div>
+
+        <div class="cap">35:00 CAP</div>
+
+        <ul>
+            <li>800m Team Run</li>
+            <li>6L Sled Push <span class="highlight">153/123kg</span></li>
+            <li>60 DB Snatch <span class="highlight">22.5/15kg</span></li>
+            <li>40 Power Clean <span class="highlight">50/35kg</span></li>
+            <li>80/60 Cal Row</li>
+            <li>60 Wall Balls <span class="highlight">9/6kg</span></li>
+            <li>800m Team Run</li>
+            <li>60m SB Lunges <span class="highlight">25/10kg</span></li>
+        </ul>
+
+    </div>
+
+    <!-- WORKOUT 2 -->
+
+    <div class="card">
+
+        <div class="badge">WORKOUT 2</div>
+
+        <div class="icon">🏋️</div>
+
+        <div class="title">FOR LOAD</div>
+
+        <ul>
+            <li>
+                <span class="highlight">A)</span>
+                Shoulder to overhead 3RM
+            </li>
+
+            <li>
+                <span class="highlight">B)</span>
+                Front squat 3RM
+            </li>
+        </ul>
+
+        <div class="description">
+            De beesten mogen los. 🔥<br><br>
+
+            Kies slim:
+            wie kan het zwaarst squatten?
+            En wie tilt de meeste kilo’s boven het hoofd? 🤔
+        </div>
+
+    </div>
+
+    <!-- WORKOUT 3 -->
+
+    <div class="card">
+
+        <div class="badge">WORKOUT 3</div>
+
+        <div class="icon">🚴</div>
+
+        <div class="title">ECHO STEPS</div>
+
+        <div class="cap">08:00 CAP</div>
+
+        <ul>
+            <li>120 Box Step Over</li>
+            <li>120/90 Echo Bike</li>
+            <li>Switch every 20 Step Overs</li>
+        </ul>
+
+    </div>
+
+    <div class="footer">
+        Battle of the Bells & Bars
+    </div>
+
+</div>
+
+</body>
+</html>
