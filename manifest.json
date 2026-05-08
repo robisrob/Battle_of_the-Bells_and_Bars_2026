@@ -1,6 +1,6 @@
 {
   "name": "Battle of the Bells & Bars",
-  "short_name": "BellsBars",
+  "short_name": "Battle",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#050505",
