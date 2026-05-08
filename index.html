@@ -1,4 +1,24 @@
+
 <!DOCTYPE html>
+<head>
+    <!-- PWA + APP ICONS -->
+
+<meta name="theme-color" content="#ff3fc4"/>
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Bells & Bars">
+
+<link rel="manifest" href="manifest.json">
+
+<!-- FAVICON -->
+
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+
+<!-- IPHONE HOME ICON -->
+
+<link rel="apple-touch-icon" href="icon-192.png">
+</head>
 <html lang="nl">
 <head>
 <meta charset="UTF-8" />
@@ -264,6 +284,10 @@ li::before{
     </div>
 
 </div>
-
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./service-worker.js');
+}
+</script>
 </body>
 </html>
